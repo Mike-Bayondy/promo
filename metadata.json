@@ -1,0 +1,8 @@
+{
+  "name": "NS3 Hub - Plateforme Éducative",
+  "description": "Une plateforme d'apprentissage moderne et minimaliste pour les élèves de NS3, offrant un accès centralisé aux cours, une gestion de notes et une salle de discussion interactive avec un assistant IA expert.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
